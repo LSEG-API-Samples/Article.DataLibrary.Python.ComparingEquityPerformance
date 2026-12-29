@@ -1,4 +1,4 @@
-# Comparing Equity Performance with the LSEG Data Library for Python
+# [Comparing Equity Performance with the LSEG Data Library for Python](https://developers.lseg.com/en/article-catalog/article/comparing-equity-performance-lseg-data-library-python)
 
 This sample demonstrates how to retrieve historical equity prices with the LSEG Data Library for Python, normalize prices, and compare historical returns, volatility, and drawdowns for Microsoft, Apple, and IBM.
 
